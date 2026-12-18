@@ -1,0 +1,52 @@
+:root{--bg:#FFF7FA;--ink:#3A2A33;--mute:#6F5D67;--blush:#FF8FB1;--shell:#FFE3EC;--link:#B03563;--line:#F0CFDB;--card:#fff;--btn:#B03563;--btn-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#1D1418;--ink:#F8EAF0;--mute:#C3AAB5;--shell:#2D1F26;--link:#FF9DBB;--line:#43303A;--card:#261A20;--btn:#FF8FB1;--btn-ink:#2A1019}}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 ui-rounded,"SF Pro Rounded",Nunito,"Segoe UI",system-ui,sans-serif;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--blush);outline-offset:3px;border-radius:4px}
+.w{max-width:920px;margin:0 auto;padding:0 22px}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:18px;padding-bottom:6px}
+.brand{font-weight:800;font-size:1.15rem;color:var(--ink);text-decoration:none}
+header nav a{margin-left:16px;font-weight:600;text-decoration:none}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(2.3rem,7vw,4.2rem);font-weight:800;max-width:12em}
+h2{font-size:clamp(1.5rem,3.6vw,2rem);font-weight:800;margin-bottom:14px}
+h3{font-size:1.1rem;font-weight:800}
+.lead{font-size:1.2rem;color:var(--mute);max-width:32em;margin:18px 0 26px}
+.btn{display:inline-block;background:var(--btn);color:var(--btn-ink);font-weight:800;padding:14px 26px;border-radius:999px;text-decoration:none}
+.btn[aria-disabled=true]{cursor:default;opacity:.85}
+.note{color:var(--mute);font-size:.95rem;margin:10px 0 0}
+/* hero: the pet walks on the ledge */
+.hero{padding:44px 0 0}
+.ledge{position:relative;height:74px;margin-top:34px;border-bottom:3px solid var(--ink)}
+.walker{position:absolute;bottom:-9px;left:0;width:72px;animation:pace 16s linear infinite;cursor:pointer;background:none;border:0;padding:0}
+.walker .flip{animation:face 16s steps(1) infinite}
+.walker svg{display:block;width:72px;height:54px;animation:bob .5s ease-in-out infinite alternate}
+.walker.hop svg{animation:hop .5s ease-out}
+.bubble{color:var(--ink);position:absolute;bottom:60px;left:50%;transform:translateX(-30%);background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:3px 12px;font-weight:700;font-size:.9rem;white-space:nowrap;opacity:0;pointer-events:none}
+.walker.say .bubble{opacity:1}
+@keyframes pace{0%{left:0}50%{left:calc(100% - 72px)}100%{left:0}}
+@keyframes face{0%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
+@keyframes bob{to{transform:translateY(-3px)}}
+@keyframes hop{30%{transform:translateY(-26px) scale(.92,1.1)}60%{transform:translateY(0) scale(1.12,.86)}}
+@media (prefers-reduced-motion:reduce){.walker,.walker .flip,.walker svg{animation:none}.walker{left:calc(50% - 36px)}}
+section{padding:54px 0 0}
+.walker svg,.pet svg{color:var(--ink)}
+.pets{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.pet{background:var(--shell);border-radius:22px;padding:18px}
+.pet svg{width:64px;height:54px;display:block;margin-bottom:8px}
+.pet p{margin:6px 0 0;font-size:.97rem;color:var(--mute)}
+.pet .get{font-size:.88rem;font-weight:700;color:var(--ink);margin-top:8px}
+ul.plain{margin:0;padding-left:1.2em;max-width:38em}
+ul.plain li{margin:6px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+footer{margin-top:64px;border-top:1px solid var(--line);padding:22px 0 34px;color:var(--mute);font-size:.95rem}
+footer a{margin-right:16px}
+/* privacy page */
+.doc{padding:34px 0 0;max-width:42rem}
+.doc h1{font-size:clamp(1.9rem,5vw,2.8rem);max-width:none}
+.doc h2{font-size:1.3rem;margin:34px 0 8px}
+.doc p,.doc li{max-width:42rem}
+.doc ul{padding-left:1.2em}
+.doc .meta{color:var(--mute)}

@@ -25,4 +25,7 @@
   <!-- Suraksha -->
   <url><loc>https://grvthakur.bid/suraksha/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://grvthakur.bid/suraksha/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <!-- Mochi Pets -->
+  <url><loc>https://grvthakur.bid/mochi-pets/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://grvthakur.bid/mochi-pets/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
