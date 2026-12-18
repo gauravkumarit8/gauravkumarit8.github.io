@@ -22,4 +22,7 @@
   <url><loc>https://grvthakur.bid/beat-the-bot/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://grvthakur.bid/sitestamp/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://grvthakur.bid/sitestamp/privacy-policy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <!-- Suraksha -->
+  <url><loc>https://grvthakur.bid/suraksha/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://grvthakur.bid/suraksha/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
