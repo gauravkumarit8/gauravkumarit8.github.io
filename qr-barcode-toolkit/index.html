@@ -3,285 +3,268 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>QR & Barcode Toolkit — Free QR Code Scanner & Generator for Android</title>
-<meta name="description" content="Scan QR codes and barcodes safely, make QR codes for links, Wi-Fi, contacts and UPI payments, scan in batches and export to CSV. No account needed. Free with ads (none on the scan screen); one-time Pro upgrade, no subscription.">
-<link rel="canonical" href="https://gauravkumarit8.github.io/QR-Barcode-Toolkit/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#00796b">
+<title>QR &amp; Barcode Toolkit: Scanner and Generator for Android</title>
+<meta name="description" content="QR code and barcode scanner and generator for Android. Checks links before you open them. Works offline, no account. Free with ads, optional one-time Pro.">
+<link rel="canonical" href="https://grvthakur.bid/qr-barcode-toolkit/">
 <meta name="robots" content="index, follow">
-
-<!-- Open Graph / Facebook -->
+<link rel="icon" type="image/png" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://gauravkumarit8.github.io/QR-Barcode-Toolkit/">
-<meta property="og:title" content="QR & Barcode Toolkit — Free QR Code Scanner & Generator">
-<meta property="og:description" content="Scan QR codes and barcodes safely and make QR codes for links, Wi-Fi, contacts and UPI payments. No account needed; your scan history stays on your phone.">
-<meta property="og:image" content="https://gauravkumarit8.github.io/QR-Barcode-Toolkit/assets/icon-512.png">
-
-<!-- Twitter -->
+<meta property="og:site_name" content="QR &amp; Barcode Toolkit">
+<meta property="og:url" content="https://grvthakur.bid/qr-barcode-toolkit/">
+<meta property="og:title" content="QR &amp; Barcode Toolkit: Scanner and Generator for Android">
+<meta property="og:description" content="QR code and barcode scanner and generator for Android. Checks links before you open them. Works offline, no account. Free with ads, optional one-time Pro.">
+<meta property="og:image" content="https://grvthakur.bid/qr-barcode-toolkit/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="QR & Barcode Toolkit — Free QR Code Scanner & Generator">
-<meta name="twitter:description" content="Scan safely, make QR codes for anything, export scans to CSV. No account. One-time Pro upgrade, no subscription.">
-<meta name="twitter:image" content="https://gauravkumarit8.github.io/QR-Barcode-Toolkit/assets/icon-512.png">
-
-<!-- Structured data for search engines -->
+<meta name="twitter:title" content="QR &amp; Barcode Toolkit: Scanner and Generator for Android">
+<meta name="twitter:description" content="QR code and barcode scanner and generator for Android. Checks links before you open them. Works offline, no account. Free with ads, optional one-time Pro.">
+<meta name="twitter:image" content="https://grvthakur.bid/qr-barcode-toolkit/assets/og-image.png">
+<link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "QR & Barcode Toolkit",
-  "operatingSystem": "ANDROID",
-  "applicationCategory": "UtilitiesApplication",
-  "description": "QR code and barcode scanner and generator for Android. Scan from the camera or a gallery photo, check links and payment codes before opening them, make QR codes for links, Wi-Fi, contacts, email, SMS, locations and UPI payments, scan in batches and export to CSV. No account, no location access. Free with ads; one-time Pro upgrade.",
-  "image": "https://gauravkumarit8.github.io/QR-Barcode-Toolkit/assets/icon-512.png",
-  "url": "https://gauravkumarit8.github.io/QR-Barcode-Toolkit/",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Person",
-    "name": "Gaurav"
-  }
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "QR & Barcode Toolkit",
+      "operatingSystem": "ANDROID",
+      "applicationCategory": "UtilitiesApplication",
+      "description": "QR code and barcode scanner and generator for Android. Check links and payment codes before opening them, scan from the camera, gallery or shared images, create Wi-Fi, event, contact, UPI, Pix and SEPA codes and barcodes, and keep a searchable history on your device. No account. Free with ads, optional one-time Pro upgrade.",
+      "image": "https://grvthakur.bid/qr-barcode-toolkit/assets/icon-512.png",
+      "url": "https://grvthakur.bid/qr-barcode-toolkit/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.grv.qr_barcode_toolkit",
+      "inLanguage": [
+        "en",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "id",
+        "hi"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Gaurav"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need an account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. There is no account and no login. Your scan and generate history is kept on your phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Scanning, creating codes and your history work without an internet connection. Ads, opening links, product lookups and the optional online link check need a connection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What data does the app collect?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We run no server and keep no account. Free users see ads from Google AdMob, which can use your IP address, ad interactions and device identifiers; you can manage your ad consent in Settings. If you turn on the optional online link check, the website address of a link (without anything after ? or #) is sent to Google Web Risk. Full details are in the privacy policy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it guarantee that a link or payment code is safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The checks look for common warning signs, such as look-alike names, shortened links and odd endings, and they show you where a link goes before it opens. They are warnings, not guarantees. A sticker pasted over a real code cannot be detected from the code alone, so check it too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which codes can it scan and create?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It scans QR codes plus EAN, UPC, Code 128, Code 39, Code 93, Codabar, ITF, Data Matrix, PDF417 and Aztec. It creates QR codes for text, links, Wi-Fi, contacts, events, phone numbers, email, SMS, WhatsApp, locations, UPI, Pix and SEPA, and barcodes in many formats, including Data Matrix, PDF417 and Aztec."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The app is free with ads, and Pro is a single one-time purchase that removes ads and unlocks the extra features."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages does it support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "English, Español, Português, Français, Deutsch, Bahasa Indonesia and हिन्दी."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
-
-<style>
-  :root {
-    --teal: #00796b;
-    --teal-dark: #00695c;
-    --teal-light: #26a69a;
-    --bg: #fafafa;
-    --text: #212121;
-    --text-grey: #666;
-  }
-  * { box-sizing: border-box; }
-  body {
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    margin: 0;
-    color: var(--text);
-    background: var(--bg);
-    line-height: 1.6;
-  }
-  header.hero {
-    background: linear-gradient(135deg, var(--teal) 0%, var(--teal-dark) 100%);
-    color: white;
-    text-align: center;
-    padding: 56px 20px 64px;
-  }
-  header.hero img.icon {
-    width: 96px;
-    height: 96px;
-    border-radius: 22px;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
-    margin-bottom: 20px;
-  }
-  header.hero h1 {
-    font-size: 1.9em;
-    margin: 0 0 12px;
-  }
-  header.hero p.tagline {
-    font-size: 1.1em;
-    max-width: 540px;
-    margin: 0 auto 28px;
-    opacity: 0.95;
-  }
-  .cta-button {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: white;
-    color: var(--teal-dark);
-    font-weight: 600;
-    font-size: 1.05em;
-    padding: 14px 28px;
-    border-radius: 999px;
-    text-decoration: none;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
-    transition: transform 0.15s ease;
-  }
-  .cta-button:hover { transform: translateY(-2px); }
-  main {
-    max-width: 960px;
-    margin: 0 auto;
-    padding: 48px 20px;
-  }
-  section { margin-bottom: 64px; }
-  h2 {
-    font-size: 1.5em;
-    text-align: center;
-    margin-bottom: 36px;
-  }
-  .features {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 24px;
-  }
-  .feature-card {
-    background: white;
-    border-radius: 16px;
-    padding: 24px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
-  }
-  .feature-card h3 {
-    margin-top: 0;
-    color: var(--teal-dark);
-    font-size: 1.1em;
-  }
-  .feature-card p {
-    color: var(--text-grey);
-    font-size: 0.95em;
-    margin-bottom: 0;
-  }
-  .screenshots {
-    display: flex;
-    gap: 20px;
-    overflow-x: auto;
-    padding: 8px 4px 20px;
-    scroll-snap-type: x mandatory;
-  }
-  .screenshots img {
-    height: 480px;
-    border-radius: 20px;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-    scroll-snap-align: start;
-    flex-shrink: 0;
-  }
-  .privacy-box {
-    background: white;
-    border-radius: 16px;
-    padding: 32px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
-    text-align: center;
-  }
-  .privacy-box a {
-    color: var(--teal-dark);
-    font-weight: 600;
-  }
-  footer {
-    text-align: center;
-    padding: 32px 20px 48px;
-    color: var(--text-grey);
-    font-size: 0.9em;
-  }
-  footer a { color: var(--teal-dark); }
-
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #121212;
-      --text: #f0f0f0;
-      --text-grey: #aaa;
-    }
-    .feature-card, .privacy-box { background: #1e1e1e; }
-  }
-</style>
 </head>
 <body>
-
-<header class="hero">
-  <img class="icon" src="assets/icon-512.png" alt="QR & Barcode Toolkit app icon">
-  <h1>QR & Barcode Toolkit</h1>
-  <p class="tagline">
-    A fast QR code and barcode scanner and generator. No account, no location
-    access, no subscription — just scan, make codes, and go. Free with ads
-    (none on the scan screen); Pro is a one-time purchase.
-  </p>
-  <!-- NOTE: this links to the Play Store URL this app WILL have once
-       published (constructed from its real, already-locked-in package
-       name, com.grv.qr_barcode_toolkit) rather than a meaningless
-       placeholder. It won't resolve to a live listing until the app is
-       actually published, but it needs no edit once it is. -->
-  <a class="cta-button" href="https://play.google.com/store/apps/details?id=com.grv.qr_barcode_toolkit">
-    ▶ Get it on Google Play
-  </a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="./"><img src="assets/icon-512.png" width="34" height="34" alt="" decoding="async"><span>QR &amp; Barcode Toolkit</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#safety">Safety</a>
+      <a href="#guides">Guides</a>
+      <a href="#faq">FAQ</a>
+      <a href="privacy-policy.html">Privacy</a>
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.grv.qr_barcode_toolkit">Get the app</a>
+    </nav>
+  </div>
 </header>
-
-<main>
-  <section id="features">
-    <h2>Everything you need, nothing you don't</h2>
-    <div class="features">
-      <div class="feature-card">
-        <h3>Instant scanning</h3>
-        <p>Point your camera at any QR code or barcode, or pick a photo from your gallery. Flashlight, pinch-to-zoom and auto zoom help with small or far-away codes.</p>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title" style="padding:0">
+  <div class="container">
+    <div class="hero-copy" style="padding-bottom:56px">
+      <span class="eyebrow">For Android · Free with ads</span>
+      <h1 id="hero-title">Scan it. Check it.<br>Then open it.</h1>
+      <p class="lead">A QR code and barcode scanner that shows where a link goes before it opens, checks payment codes, and creates your own codes. Scanning and history work offline, with no account.</p>
+      <div class="cta-row">
+        <a class="btn btn-light" href="https://play.google.com/store/apps/details?id=com.grv.qr_barcode_toolkit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l15 9-15 9z" fill="currentColor" stroke="none"/></svg> Get it on Google Play</a>
+        <a class="btn btn-ghost" href="#features">See what it does</a>
       </div>
-      <div class="feature-card">
-        <h3>Safer scanning</h3>
-        <p>Links are checked for common warning signs before you open them. Payment codes show who you are about to pay, and the amount, before anything opens. These are warnings, not guarantees.</p>
-      </div>
-      <div class="feature-card">
-        <h3>Make QR codes for anything</h3>
-        <p>Links, text, Wi-Fi (including hidden networks), phone numbers, email, SMS, locations, contact cards and UPI payment codes, plus Code 128, EAN-13, UPC-A, Code 39 and ITF barcodes.</p>
-      </div>
-      <div class="feature-card">
-        <h3>Batch scan and CSV export</h3>
-        <p>Scan many codes one after another into a list, then export it as a spreadsheet file. Handy for stock, events and shops.</p>
-      </div>
-      <div class="feature-card">
-        <h3>Smart results</h3>
-        <p>Contact cards and calendar events are shown clearly and can be saved from the result screen. Scan a product barcode and search for it online in one tap.</p>
-      </div>
-      <div class="feature-card">
-        <h3>History you can search</h3>
-        <p>Every scan and generated code is saved on your phone, grouped by day. Search it, or star your favorites.</p>
-      </div>
-      <div class="feature-card">
-        <h3>Pro, one time</h3>
-        <p>Remove ads, lift the history limit, export to CSV, and make colored or rounded QR codes with your own logo. One purchase, no subscription.</p>
-      </div>
-      <div class="feature-card">
-        <h3>Privacy by design</h3>
-        <p>No account and no location access. Scanning and making codes happen on your phone, and your history stays there. Ads are shown with your consent where the law requires it.</p>
-      </div>
+      <ul class="chips" aria-label="Highlights">
+        <li>No account</li><li>Scanning works offline</li><li>One-time Pro, no subscription</li><li>7 languages</li>
+      </ul>
     </div>
-  </section>
-
-  <section id="guides">
-    <h2>Quick guides</h2>
-    <div class="features">
-      <div class="feature-card">
-        <h3><a href="how-to-make-wifi-qr-code.html">How to make a Wi-Fi QR code</a></h3>
-        <p>Let guests join your network by scanning, with no typing.</p>
-      </div>
-      <div class="feature-card">
-        <h3><a href="how-to-make-upi-qr-code.html">How to make a UPI QR code</a></h3>
-        <p>Create a payment code for your shop, and check codes before you pay.</p>
-      </div>
-      <div class="feature-card">
-        <h3><a href="how-to-scan-many-qr-codes-to-csv.html">Scan many codes and export to CSV</a></h3>
-        <p>Batch scanning for stock, tickets and events.</p>
-      </div>
+    <div class="hero-visual" aria-hidden="false">
+      <div class="phone"><img src="assets/screenshot-generate.png" width="1080" height="1920" alt="The Generate screen of the app" decoding="async"></div>
+      <div class="phone"><img src="assets/screenshot-scan.png" width="1080" height="1920" alt="The Scan screen of the app" decoding="async"></div>
+      <div class="phone"><img src="assets/screenshot-history.png" width="1080" height="1920" alt="The History screen of the app" decoding="async"></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="screenshots">
-    <h2>See it in action</h2>
-    <div class="screenshots">
-      <img src="assets/screenshot-scan.png" alt="QR & Barcode Toolkit Scan screen with live camera detection">
-      <img src="assets/screenshot-generate.png" alt="QR & Barcode Toolkit Generate screen creating a WiFi QR code">
-      <img src="assets/screenshot-history.png" alt="QR & Barcode Toolkit History screen with search and favorites">
+<section id="safety" aria-labelledby="safety-title">
+  <div class="container split">
+    <div>
+      <span class="eyebrow">Check before you open</span>
+      <div class="section-head" style="margin-bottom:0"><h2 id="safety-title">Know where a code takes you</h2></div>
+      <p style="color:var(--muted)">QR codes hide the address behind a picture, which is why scams use them. The app shows the destination first, so you decide.</p>
+      <ul class="checks"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>See the full website address before a link opens</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Warnings for look-alike brand sites, shortened links and tricky endings</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Payment codes (UPI, Pix, SEPA) show who you are about to pay, with a reminder to check that no sticker is pasted over another code</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Warnings for open or old (WEP) Wi-Fi, crypto addresses and pre-written SMS</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Optional online check with Google Web Risk. It is off by default and sends only the website address, without anything after ? or #</span></li></ul>
+      <p class="fine">These checks help you spot common tricks. They are warnings, not guarantees. Use your own judgment, especially when money is involved.</p>
     </div>
-  </section>
+    <div class="verdict" role="img" aria-label="Illustration of the warning the app shows for a shortened link">
+      <span class="tag">Illustration</span>
+      <div class="banner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18v.01"/></svg><span>Be careful with this link<small>A quick check on your phone. It can't guarantee a link is safe.</small></span></div>
+      <small>You are going to</small>
+      <div class="host">short.example</div>
+      <p class="reason">This is a shortened link: the real destination is hidden until you open it.</p>
+      <div class="actions"><span class="open">Open anyway</span><span class="cancel">Cancel</span></div>
+    </div>
+  </div>
+</section>
 
-  <section id="privacy">
-    <div class="privacy-box">
-      <h2 style="margin-bottom:12px;">Your data stays yours</h2>
-      <p>
-        No account required. No location access, ever. Your scan and
-        generate history is stored only on your phone. The free version shows
-        ads, and where the law requires it the app asks for your consent
-        first. Read the full <a href="privacy-policy.html">Privacy Policy</a>.
-      </p>
+<section id="features" class="alt" aria-labelledby="features-title">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Features</span><h2 id="features-title">Everything you need, nothing you don't</h2><p>Fast scanning, flexible code creation, and a history that stays on your phone.</p></div>
+    <div class="grid feat"><article class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg></div><h3>Scan almost anything</h3><p>QR codes plus EAN, UPC, Code 128, Code 39, Code 93, Codabar, ITF, Data Matrix, PDF417 and Aztec. Use the camera, your gallery, or images shared from other apps. Tap to focus, zoom slider, flashlight, and a mode for light codes on dark backgrounds.</p></article><article class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h3M20 17v4"/></svg></div><h3>Create codes for anything</h3><p>Text, links, Wi-Fi, contacts, events, phone, email, SMS, WhatsApp, locations, UPI, Pix and SEPA, plus barcodes. With Pro, add colors, rounded dots, a logo and a "SCAN ME" frame.</p></article><article class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12"/><path d="M3 6l1 1 2-2M3 12l1 1 2-2M3 18l1 1 2-2"/></svg></div><h3>Batch scan and count</h3><p>Scan many codes into one list, count identical items with + and −, then share it or export to CSV (Pro). Handy for stock, tickets and events.</p></article><article class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg></div><h3>Wi-Fi in one tap</h3><p>Scan a Wi-Fi code and join with one tap on Android 11 and newer. Make a Wi-Fi code for guests, or a printable Wi-Fi sign as a PDF.</p></article><article class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M3 4h2l2.4 11h10.2L20 8H6.2"/></svg></div><h3>Product lookups</h3><p>Scan a product barcode to compare prices, search the web, find book details or food facts. These open in your browser.</p></article><article class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>History you control</h3><p>Kept on your device with search, favorites, notes and labels. Export to CSV, or back up and restore as text. No account needed.</p></article><article class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Fast to open</h3><p>A home-screen widget, an app-icon shortcut and a Quick Settings tile open the scanner in one tap.</p></article><article class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></div><h3>Seven languages</h3><p>English, Español, Português, Français, Deutsch, Bahasa Indonesia and हिन्दी.</p></article></div>
+  </div>
+</section>
+
+<section aria-labelledby="how-title">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">How it works</span><h2 id="how-title">Three steps</h2></div>
+    <ol class="steps">
+      <li><h3>Point</h3><p>Open the app and aim at a QR code or barcode, or pick a photo from your gallery.</p></li>
+      <li><h3>Check</h3><p>See the website and any warning signs before anything opens. Payment codes show who you are paying.</p></li>
+      <li><h3>Open or create</h3><p>Open the link, copy it, search for the product, or make a code of your own to share or print.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="alt" aria-labelledby="see-title">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Screens</span><h2 id="see-title">See it in action</h2></div>
+    <div class="gallery">
+      <figure><div class="phone"><img src="assets/screenshot-scan.png" width="1080" height="1920" alt="Scan screen" loading="lazy" decoding="async"></div><figcaption>Scan with the camera, with zoom and flashlight.</figcaption></figure>
+      <figure><div class="phone"><img src="assets/screenshot-generate.png" width="1080" height="1920" alt="Generate screen" loading="lazy" decoding="async"></div><figcaption>Create codes for Wi-Fi, links, payments and more.</figcaption></figure>
+      <figure><div class="phone"><img src="assets/screenshot-history.png" width="1080" height="1920" alt="History screen" loading="lazy" decoding="async"></div><figcaption>A searchable history that stays on your phone.</figcaption></figure>
     </div>
-  </section>
+  </div>
+</section>
+
+<section aria-labelledby="pro-title">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Free and Pro</span><h2 id="pro-title">Free with ads. Pro is one purchase.</h2><p>Pro is a one-time purchase with no subscription. Free users can watch a short ad to use one Pro feature once.</p></div>
+    <div class="table-wrap"><table class="compare">
+      <thead><tr><th scope="col">What you get</th><th scope="col">Free</th><th scope="col" class="pro">Pro</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Scanning, link and payment checks</th><td class="yes">Included</td><td class="pro yes">Included</td></tr>
+        <tr><th scope="row">Creating codes and barcodes</th><td class="yes">Included</td><td class="pro yes">Included</td></tr>
+        <tr><th scope="row">History on your device</th><td>Up to 50 items</td><td class="pro">No limit</td></tr>
+        <tr><th scope="row">Ads</th><td>Yes</td><td class="pro">None</td></tr>
+        <tr><th scope="row">Styled codes (colors, rounded dots, logo)</th><td>Watch an ad to use once</td><td class="pro">Included</td></tr>
+        <tr><th scope="row">Print-quality export and CSV export</th><td>Watch an ad to use once</td><td class="pro">Included</td></tr>
+      </tbody></table></div>
+  </div>
+</section>
+
+<section id="guides" class="alt" aria-labelledby="guides-title">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">Guides</span><h2 id="guides-title">Quick how-tos</h2></div>
+    <div class="grid">
+      <a class="card" href="how-to-make-wifi-qr-code.html"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></svg></div><h3>How to make a Wi-Fi QR code</h3><p>Let guests join your network by scanning, with no typing.</p><span class="more">Read the guide →</span></a>
+      <a class="card" href="how-to-make-upi-qr-code.html"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h3M20 17v4"/></svg></div><h3>How to make a UPI QR code</h3><p>Create a payment code for your shop, and check codes before you pay.</p><span class="more">Read the guide →</span></a>
+      <a class="card" href="how-to-scan-many-qr-codes-to-csv.html"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12"/><path d="M3 6l1 1 2-2M3 12l1 1 2-2M3 18l1 1 2-2"/></svg></div><h3>Scan many codes and export to CSV</h3><p>Batch scanning with counts, for stock, tickets and events.</p><span class="more">Read the guide →</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">FAQ</span><h2 id="faq-title">Questions, answered</h2></div>
+    <div class="faq"><details><summary>Do I need an account?</summary><p>No. There is no account and no login. Your scan and generate history is kept on your phone.</p></details><details><summary>Does it work offline?</summary><p>Scanning, creating codes and your history work without an internet connection. Ads, opening links, product lookups and the optional online link check need a connection.</p></details><details><summary>What data does the app collect?</summary><p>We run no server and keep no account. Free users see ads from Google AdMob, which can use your IP address, ad interactions and device identifiers; you can manage your ad consent in Settings. If you turn on the optional online link check, the website address of a link (without anything after ? or #) is sent to Google Web Risk. Full details are in the <a href="privacy-policy.html">privacy policy</a>.</p></details><details><summary>Can it guarantee that a link or payment code is safe?</summary><p>No. The checks look for common warning signs, such as look-alike names, shortened links and odd endings, and they show you where a link goes before it opens. They are warnings, not guarantees. A sticker pasted over a real code cannot be detected from the code alone, so check it too.</p></details><details><summary>Which codes can it scan and create?</summary><p>It scans QR codes plus EAN, UPC, Code 128, Code 39, Code 93, Codabar, ITF, Data Matrix, PDF417 and Aztec. It creates QR codes for text, links, Wi-Fi, contacts, events, phone numbers, email, SMS, WhatsApp, locations, UPI, Pix and SEPA, and barcodes in many formats, including Data Matrix, PDF417 and Aztec.</p></details><details><summary>Is there a subscription?</summary><p>No. The app is free with ads, and Pro is a single one-time purchase that removes ads and unlocks the extra features.</p></details><details><summary>Which languages does it support?</summary><p>English, Español, Português, Français, Deutsch, Bahasa Indonesia and हिन्दी.</p></details></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="container">
+    <div class="cta-band">
+      <h2>Scan with a little more confidence</h2>
+      <p>Free to try, no account, and Pro is a single purchase if you want it.</p>
+      <a class="btn btn-light" href="https://play.google.com/store/apps/details?id=com.grv.qr_barcode_toolkit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l15 9-15 9z" fill="currentColor" stroke="none"/></svg> Get it on Google Play</a>
+    </div>
+  </div>
+</section>
 </main>
-
-<footer>
-  <p>
-    QR &amp; Barcode Toolkit · <a href="privacy-policy.html">Privacy Policy</a>
-    · Contact: <a href="mailto:gaurav954624@gmail.com">gaurav954624@gmail.com</a>
-  </p>
-  <p>© 2026 Gaurav. All rights reserved.</p>
-  <p style="font-size:0.85em;color:#777;">QR Code is a registered trademark of DENSO WAVE INCORPORATED.</p>
+<footer class="site-footer">
+  <div class="container">
+    <nav aria-label="Footer">
+      <a href="./">Home</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="how-to-make-wifi-qr-code.html">Wi-Fi QR guide</a>
+      <a href="how-to-make-upi-qr-code.html">UPI QR guide</a>
+      <a href="how-to-scan-many-qr-codes-to-csv.html">Batch scan guide</a>
+      <a href="mailto:gaurav954624@gmail.com">Contact</a>
+    </nav>
+    <div>&copy; 2026 Gaurav. All rights reserved.</div>
+    <div>QR Code is a registered trademark of DENSO WAVE INCORPORATED. Google Play is a trademark of Google LLC.</div>
+  </div>
 </footer>
-
 </body>
 </html>
