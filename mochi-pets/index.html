@@ -1,94 +1,101 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#B03563">
 <title>Mochi Pets: cute pets that live on your Android screen</title>
 <meta name="description" content="Mochi Pets puts small animated pets on your Android screen. They walk, climb the edges, hang from the top, nap and react when you tap or throw them. Free, no account.">
 <link rel="canonical" href="https://grvthakur.bid/mochi-pets/">
-<meta property="og:title" content="Mochi Pets: cute pets that live on your Android screen">
-<meta property="og:description" content="Small animated pets that walk, climb, nap and react to taps on top of your Android screen.">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/svg+xml" href="/assets/fav-mochi-pets.svg">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Mochi Pets">
 <meta property="og:url" content="https://grvthakur.bid/mochi-pets/">
-<meta name="theme-color" content="#FFF7FA">
-<link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Mochi Pets","applicationCategory":"EntertainmentApplication","operatingSystem":"Android 8.0+","description":"Small animated pets that live on top of your Android screen.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://grvthakur.bid/mochi-pets/"}</script>
+<meta property="og:title" content="Mochi Pets: cute pets that live on your Android screen">
+<meta property="og:description" content="Mochi Pets puts small animated pets on your Android screen. They walk, climb the edges, hang from the top, nap and react when you tap or throw them. Free, no account.">
+<meta property="og:image" content="https://grvthakur.bid/assets/og-mochi-pets.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mochi Pets: cute pets that live on your Android screen">
+<meta name="twitter:description" content="Mochi Pets puts small animated pets on your Android screen. They walk, climb the edges, hang from the top, nap and react when you tap or throw them. Free, no account.">
+<meta name="twitter:image" content="https://grvthakur.bid/assets/og-mochi-pets.png">
+<link rel="stylesheet" href="/assets/app.css">
+<style>:root{--bg:#FFF7FA;--surface:#ffffff;--surface-2:#FDEBF2;--ink:#3A2A33;--muted:#6F5D67;--line:#F0DCE5;--link:#B03563;--brand:#B03563;--brand-d:#7E2147;--brand-l:#FF8FB1;--on-brand:#ffffff;--accent:#B03563;--hero-a:#BE3A6C;--hero-b:#B03563;--hero-c:#7E2147;--glow:rgba(255,143,177,.55);--btn-light-ink:#7E2147;--hl:#FFE3EC}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1E1519;--surface:#2A1D23;--surface-2:#33242B;--ink:#FCEFF4;--muted:#CDB5C0;--line:#4A333D;--link:#FF9DBD;--accent:#FF9DBD}}:root[data-theme="dark"]{--bg:#1E1519;--surface:#2A1D23;--surface-2:#33242B;--ink:#FCEFF4;--muted:#CDB5C0;--line:#4A333D;--link:#FF9DBD;--accent:#FF9DBD}
+.stage{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:34px 28px 22px;box-shadow:0 28px 70px rgba(0,0,0,.35);width:min(100%,420px);color:var(--ink)}
+.ledge{position:relative;height:74px;border-bottom:3px solid var(--ink)}
+.walker{position:absolute;bottom:-9px;left:0;width:72px;animation:pace 9s linear infinite;cursor:pointer;background:none;border:0;padding:0;color:var(--ink)}
+.walker .flip{animation:face 9s steps(1) infinite}
+.walker svg{display:block;width:72px;height:54px;animation:bob .5s ease-in-out infinite alternate}
+.walker.hop svg{animation:hop .5s ease-out}
+.bubble{color:var(--ink);position:absolute;bottom:60px;left:50%;transform:translateX(-30%);background:var(--surface-2);border:2px solid var(--ink);border-radius:14px;padding:3px 12px;font-weight:700;font-size:.9rem;white-space:nowrap;opacity:0;pointer-events:none}
+.walker.say .bubble{opacity:1}
+.stage-note{margin:18px 0 0;text-align:center;font-size:.85rem;color:var(--muted)}
+@keyframes pace{0%{left:0}50%{left:calc(100% - 72px)}100%{left:0}}
+@keyframes face{0%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
+@keyframes bob{to{transform:translateY(-3px)}}
+@keyframes hop{30%{transform:translateY(-26px) scale(.92,1.1)}60%{transform:translateY(0) scale(1.12,.86)}}
+@media (prefers-reduced-motion:reduce){.walker,.walker .flip,.walker svg{animation:none}.walker{left:calc(50% - 36px)}}
+.pet svg{width:72px;height:54px;display:block;color:var(--ink)}
+.pet h3{margin:12px 0 6px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Mochi Pets",
+      "operatingSystem": "ANDROID",
+      "applicationCategory": "EntertainmentApplication",
+      "description": "Mochi Pets puts small animated pets on your Android screen. They walk, climb the edges, hang from the top, nap and react when you tap or throw them. Free, no account.",
+      "url": "https://grvthakur.bid/mochi-pets/",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Gaurav"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="/mochi-pets/"><span class="mark" aria-hidden="true">M</span><span>Mochi Pets</span></a>
+    <nav class="nav" aria-label="Main"><a href="#pets">Pets</a><a href="#what">What they do</a><a href="privacy.html">Privacy</a><a href="/">All apps</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero mid" style="padding:0"><div class="container">
+  <div class="hero-copy"><span class="eyebrow">Live pets for Android</span><h1>A small cat lives on your phone screen.</h1><p class="lead">Mochi naps, wanders, climbs the edges and hangs from the top of your screen. Tap, drag or throw it. It never gets in the way of what you are doing.</p>
+  <div class="cta-row"><span class="pill"><i></i>Coming soon to Google Play</span><a class="btn btn-ghost" href="#pets">Meet the pets</a></div>
+  <p style="margin:18px 0 0;opacity:.9;font-size:.95rem">Android 8.0 or newer. Free. No account.</p></div>
+  <div class="hero-art centered"><div class="stage" aria-hidden="false"><div class="ledge"><button class="walker" id="walker" aria-label="Mochi the cat. Tap to say hi."><span class="bubble" id="bubble">mew</span><span class="flip" style="display:block"><svg viewBox="0 0 72 54" aria-hidden="true"><use href="#mochi"/></svg></span></button></div><p class="stage-note">Tap the cat</p></div></div></div></section>
+<section id="pets"><div class="container"><div class="section-head"><span class="eyebrow">Pets</span><h2>Four pets, each with its own habits</h2></div><div class="grid feat"><article class="card pet"><svg viewBox="0 0 72 54" aria-hidden="true"><use href="#mochi"/></svg><h3>Mochi</h3><p>Sleepy white cat. Climbs walls and naps a lot.</p><span class="badge live">Free</span></article><article class="card pet"><svg viewBox="0 0 72 54" aria-hidden="true"><use href="#bholu"/></svg><h3>Bholu</h3><p>Loyal, goofy street dog. Fast on the ground, barks when tapped.</p><span class="badge live">Watch 2 ads, reach Mochi level 3, or buy</span></article><article class="card pet"><svg viewBox="0 0 72 54" aria-hidden="true"><use href="#jelly"/></svg><h3>Jelly</h3><p>Bouncy slime. Hops around and sticks to walls.</p><span class="badge live">Watch 2 ads, reach Mochi level 5, or buy</span></article><article class="card pet"><svg viewBox="0 0 72 54" aria-hidden="true"><use href="#boo"/></svg><h3>Boo</h3><p>Shy little ghost. Floats around and drifts up walls.</p><span class="badge live">Watch 3 ads, reach Mochi level 8, or buy</span></article></div></div></section>
+<section id="what" class="alt"><div class="container"><div class="section-head"><span class="eyebrow">What they do</span><h2>What they do</h2></div><ul class="checks"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Walk, sit, nap, climb the screen edges and hang from the top.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>React when tapped, and fall and bounce when you drag and throw them.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Grow: your pet earns XP and levels, gets happier when you play, and a daily reward keeps a streak.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Daily quests: three small goals each day, like a treat or a few taps, for bonus XP. A home screen widget shows your pet, its mood and your quest progress, with a treat button.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Sit on your app icons: put a live pet on any app, or add a home screen shortcut with the pet on the icon.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>React to your phone: cheer when you plug in the charger or unlock, bop along when music plays, and get tossed around when you shake the phone.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Sleep at night and when the battery is low, with a battery saver mode.</span></li></ul></div></section>
+<section id="free"><div class="container"><div class="section-head"><span class="eyebrow">Free, with optional extras</span><h2>Free, with optional extras</h2></div><div class="callout"><p style="margin:0 0 12px">Mochi and the whole app are free. Ads appear only inside the app, and only when you choose to watch one to unlock a pet. You can also unlock pets by levelling up, or buy them.</p><p style="margin:0 0 12px">Mochi Plus is an optional subscription: no ads, double XP and more live pets on your icons. Cancel any time in Google Play.</p></div></div></section>
+<section id="permission" class="alt"><div class="container"><div class="section-head"><span class="eyebrow">Permission</span><h2>One permission, and why</h2></div><div class="callout"><p>Mochi Pets needs <b>Display over other apps</b> so it can draw the pet on your screen. That is all it is used for. The app does not read, record or capture your screen or what is in other apps, and it has no account or sign-in. <a href="privacy.html">Read the privacy policy</a>.</p></div></div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <nav aria-label="Footer"><a href="/mochi-pets/privacy.html">Privacy policy</a><a href="/">All apps by Gaurav</a><a href="mailto:gaurav954624@gmail.com">Contact</a></nav>
+    <div>&copy; 2026 grvthakur. All rights reserved.</div>
+    <div>Google Play and Android are trademarks of Google LLC.</div>
+  </div>
+</footer><svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <symbol id="mochi" viewBox="0 0 72 54"><g stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M14 34c-9-2-10-14-3-17" fill="none"/><ellipse cx="33" cy="37" rx="19" ry="12" fill="#fff"/><path d="M42 20l3-10 7 6zM60 20l-3-10-7 6z" fill="#fff"/><circle cx="51" cy="26" r="12" fill="#fff"/><path d="M26 47v-5M40 47v-5" fill="none"/></g><circle cx="47" cy="25" r="1.8" fill="#3A2A33"/><circle cx="56" cy="25" r="1.8" fill="#3A2A33"/><ellipse cx="51.5" cy="29" rx="1.6" ry="1.1" fill="#FF8FB1"/></symbol>
  <symbol id="bholu" viewBox="0 0 64 54"><g stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="28" cy="36" rx="19" ry="11" fill="#E0A96D"/><circle cx="46" cy="26" r="12" fill="#E0A96D"/><path d="M36 18c-7 0-8 12-3 14M56 18c6 3 4 12-1 12" fill="#B9793A"/><path d="M18 47v-5M34 47v-5M10 32l-5-8" fill="none"/></g><circle cx="43" cy="25" r="1.8" fill="#3A2A33"/><circle cx="51" cy="25" r="1.8" fill="#3A2A33"/><circle cx="47" cy="30" r="2.4" fill="#3A2A33"/></symbol>
  <symbol id="jelly" viewBox="0 0 64 54"><g stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M8 46c-2-18 8-34 24-34s26 16 24 34z" fill="#8FD9B6"/></g><ellipse cx="24" cy="30" rx="2.4" ry="3.2" fill="#3A2A33"/><ellipse cx="40" cy="30" rx="2.4" ry="3.2" fill="#3A2A33"/><path d="M28 38q4 3 8 0" stroke="#3A2A33" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M18 20q4-5 9-5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/></symbol>
  <symbol id="boo" viewBox="0 0 64 54"><g stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M12 48V26C12 14 20 6 32 6s20 8 20 20v22l-7-5-6 5-7-5-6 5-6-5z" fill="#F1ECFF"/></g><circle cx="25" cy="25" r="3" fill="#3A2A33"/><circle cx="39" cy="25" r="3" fill="#3A2A33"/><ellipse cx="32" cy="34" rx="3" ry="2.4" fill="#FF8FB1"/></symbol>
-</svg>
-
-<header><div class="w"><a class="brand" href="/mochi-pets/">Mochi Pets</a><nav><a href="#pets">Pets</a><a href="privacy.html">Privacy</a></nav></div></header>
-
-<main class="w">
- <div class="hero">
-  <h1>A small cat lives on your phone screen.</h1>
-  <p class="lead">Mochi naps, wanders, climbs the edges and hangs from the top of your screen. Tap, drag or throw it. It never gets in the way of what you are doing.</p>
-  <a class="btn" href="#" aria-disabled="true">Coming soon to Google Play</a>
-  <!-- When the app is live, replace href="#" with the Google Play link and change the text to "Get it on Google Play". -->
-  <p class="note">Android 8.0 or newer. Free. No account.</p>
-  <div class="ledge">
-   <button class="walker" id="walker" aria-label="Mochi the cat. Tap to say hi.">
-    <span class="bubble" id="bubble">mew</span>
-    <span class="flip" style="display:block"><svg viewBox="0 0 72 54" aria-hidden="true"><use href="#mochi"/></svg></span>
-   </button>
-  </div>
- </div>
-
- <section id="pets">
-  <h2>Four pets, each with its own habits</h2>
-  <div class="pets">
-   <div class="pet"><svg viewBox="0 0 72 54" aria-hidden="true"><use href="#mochi"/></svg><h3>Mochi</h3><p>Sleepy white cat. Climbs walls and naps a lot.</p><div class="get">Free</div></div>
-   <div class="pet"><svg viewBox="0 0 64 54" aria-hidden="true"><use href="#bholu"/></svg><h3>Bholu</h3><p>Loyal, goofy street dog. Fast on the ground, barks when tapped.</p><div class="get">Watch 2 ads, reach Mochi level 3, or buy</div></div>
-   <div class="pet"><svg viewBox="0 0 64 54" aria-hidden="true"><use href="#jelly"/></svg><h3>Jelly</h3><p>Bouncy slime. Hops around and sticks to walls.</p><div class="get">Watch 2 ads, reach Mochi level 5, or buy</div></div>
-   <div class="pet"><svg viewBox="0 0 64 54" aria-hidden="true"><use href="#boo"/></svg><h3>Boo</h3><p>Shy little ghost. Floats around and drifts up walls.</p><div class="get">Watch 3 ads, reach Mochi level 8, or buy</div></div>
-  </div>
- </section>
-
- <section>
-  <div class="cols">
-   <div>
-    <h2>What they do</h2>
-    <ul class="plain">
-     <li>Walk, sit, nap, climb the screen edges and hang from the top.</li>
-     <li>React when tapped, and fall and bounce when you drag and throw them.</li>
-     <li>Grow: your pet earns XP and levels, gets happier when you play, and a daily reward keeps a streak.</li>
-     <li>Daily quests: three small goals each day, like a treat or a few taps, for bonus XP. A home screen widget shows your pet, its mood and your quest progress, with a treat button.</li>
-     <li>Sit on your app icons: put a live pet on any app, or add a home screen shortcut with the pet on the icon.</li>
-     <li>React to your phone: cheer when you plug in the charger or unlock, bop along when music plays, and get tossed around when you shake the phone.</li>
-     <li>Sleep at night and when the battery is low, with a battery saver mode.</li>
-    </ul>
-   </div>
-   <div>
-    <h2>Free, with optional extras</h2>
-    <p>Mochi and the whole app are free. Ads appear only inside the app, and only when you choose to watch one to unlock a pet. You can also unlock pets by levelling up, or buy them.</p>
-    <p>Mochi Plus is an optional subscription: no ads, double XP and more live pets on your icons. Cancel any time in Google Play.</p>
-   </div>
-  </div>
- </section>
-
- <section>
-  <h2>One permission, and why</h2>
-  <p style="max-width:38em">Mochi Pets needs <b>Display over other apps</b> so it can draw the pet on your screen. That is all it is used for. The app does not read, record or capture your screen or what is in other apps, and it has no account or sign-in. <a href="privacy.html">Read the privacy policy</a>.</p>
- </section>
-</main>
-
-<footer><div class="w"><a href="privacy.html">Privacy policy</a><a href="mailto:gaurav954624@gmail.com">Contact</a><a href="/">More apps by Gaurav</a><p>Mochi Pets is published by Gaurav (grvthakur). Android is a trademark of Google LLC.</p></div></footer>
-
-<script>
-(function(){
- var w=document.getElementById('walker'),b=document.getElementById('bubble'),
- s=['mew','purr','zzz','hi!','mochi!'],i=0,t;
- w.addEventListener('click',function(){
-  b.textContent=s[i++%s.length];
-  w.classList.remove('hop');void w.offsetWidth;w.classList.add('hop','say');
-  clearTimeout(t);t=setTimeout(function(){w.classList.remove('say','hop')},1400);
- });
-})();
-</script>
+</svg><script>(function(){var w=document.getElementById('walker'),b=document.getElementById('bubble'),s=['mew','purr','zzz','hi!','mochi!'],i=0,t;w.addEventListener('click',function(){b.textContent=s[i++%s.length];w.classList.remove('hop');void w.offsetWidth;w.classList.add('hop','say');clearTimeout(t);t=setTimeout(function(){w.classList.remove('say','hop')},1400);});})();</script>
 </body>
 </html>
